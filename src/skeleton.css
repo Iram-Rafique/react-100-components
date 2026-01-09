@@ -1,0 +1,15 @@
+.skeleton {
+    background: #905858;
+ 
+    margin-bottom: 10px;
+}
+
+.skeleton.title {
+    height: 20px;
+    width: 60%;
+}
+
+.skeleton.line {
+    height: 14px;
+    width: 100%;
+}

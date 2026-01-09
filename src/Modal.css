@@ -1,0 +1,20 @@
+.modal-container {
+    display: none;
+
+}
+
+.modal-container.show {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.8);
+
+}
+
+.modal-content {
+    background-color: aqua;
+    padding: 100px;
+
+}

@@ -1,0 +1,7 @@
+.accordian-content {
+    display: none;
+}
+
+.accordian-content.show {
+    display: block;
+}
